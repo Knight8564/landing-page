@@ -1,0 +1,123 @@
+:root {
+  --neon-blue: #00f2ff;
+  --neon-purple: #bc13fe;
+  --dark-bg: #050a15;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #0a192f 0%, #050a15 100%);
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  overflow: hidden;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The Card Styling */
+.portfolio-card {
+  background: rgba(10, 25, 47, 0.7);
+  border: 2px solid var(--neon-blue);
+  padding: 2rem;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 242, 255, 0.6);
+  border-color: var(--neon-purple);
+}
+
+.glow-button {
+  background: transparent;
+  color: var(--neon-blue);
+  border: 1px solid var(--neon-blue);
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+.glow-button:hover {
+  background: var(--neon-blue);
+  color: #000;
+  box-shadow: 0 0 20px var(--neon-blue), 0 0 40px var(--neon-blue);
+  cursor: pointer;
+}
+
+/* Splash Message Styling */
+.splash-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.splash-message {
+  background: rgba(10, 25, 47, 0.9);
+  border: 3px solid #ff0055;
+  border-radius: 10px;
+  padding: 2.5rem;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(255, 0, 85, 0.5), inset 0 0 20px rgba(255, 0, 85, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.splash-message p {
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 2rem 0;
+  letter-spacing: 0.5px;
+}
+
+.splash-text {
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 2rem 0;
+  letter-spacing: 0.5px;
+  white-space: pre-line;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.close-button {
+  background: #ff0055;
+  color: #fff;
+  border: none;
+  padding: 10px 30px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.close-button:hover {
+  background: #ff3377;
+  box-shadow: 0 0 20px rgba(255, 0, 85, 0.7);
+}
